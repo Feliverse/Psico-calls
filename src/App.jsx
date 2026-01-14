@@ -9,16 +9,18 @@ import Dashboard from './pages/Dashboard'
 
 function App() {
   return (
-    <div>
+    <div id="app">
       <Nav />
-      <main style={{ padding: 20 }}>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/login" element={<Login />} />
-          <Route path="/register" element={<Register />} />
-          <Route path="/book" element={<Book />} />
-          <Route path="/dashboard" element={<Dashboard />} />
-        </Routes>
+      <main>
+        <div className="container">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/register" element={<Register />} />
+            <Route path="/book" element={<Book />} />
+            <Route path="/dashboard" element={<Dashboard />} />
+          </Routes>
+        </div>
       </main>
     </div>
   )
